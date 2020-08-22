@@ -1,6 +1,6 @@
 # RFCのリスト
 
-JDimを開発するために共有するべき事項まとめた文書(RFC)の一覧です。<br>
+JDimを開発するために共有するべき事項をまとめた文書(RFC)の一覧です。<br>
 RFCプロセス自体については [README] を参照してください。
 
 - [0000 - RFCのテンプレート](https://github.com/JDimproved/rfcs/blob/master/0000-template.md)
