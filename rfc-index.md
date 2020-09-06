@@ -7,5 +7,6 @@ RFCプロセス自体については [README] を参照してください。
 - [0005 - リリースサイクル](https://github.com/JDimproved/rfcs/blob/master/docs/0005-release-cycle.md)
 - [0006 - プラットフォームのサポート](https://github.com/JDimproved/rfcs/blob/master/docs/0006-platform-support.md)
 - [0010 - GTK2版のサポート終了](https://github.com/JDimproved/rfcs/blob/master/docs/0010-end-of-gtk2-support.md)
+- [0011 - Windows(MinGW)版のサポート終了](https://github.com/JDimproved/rfcs/blob/master/docs/0011-give-up-windows-support.md)
 
 [README]: https://github.com/JDimproved/rfcs/blob/master/README.md
