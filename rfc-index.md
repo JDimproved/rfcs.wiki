@@ -9,5 +9,6 @@ RFCプロセス自体については [README] を参照してください。
 - [0010 - GTK2版のサポート終了](https://github.com/JDimproved/rfcs/blob/master/docs/0010-end-of-gtk2-support.md)
 - [0011 - Windows(MinGW)版のサポート終了](https://github.com/JDimproved/rfcs/blob/master/docs/0011-give-up-windows-support.md)
 - [0012 - Autotoolsのサポート終了](https://github.com/JDimproved/rfcs/blob/master/docs/0012-end-of-autotools-support.md)
+- [0013 - ライセンス GPL-2.0-or-later を導入する](https://github.com/JDimproved/rfcs/blob/master/docs/0013-introduce-license-gpl-2.0-or-later.md)
 
 [README]: https://github.com/JDimproved/rfcs/blob/master/README.md
