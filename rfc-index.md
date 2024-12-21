@@ -10,5 +10,7 @@ RFCプロセス自体については [README] を参照してください。
 - [0011 - Windows(MinGW)版のサポート終了](https://github.com/JDimproved/rfcs/blob/master/docs/0011-give-up-windows-support.md)
 - [0012 - Autotoolsのサポート終了](https://github.com/JDimproved/rfcs/blob/master/docs/0012-end-of-autotools-support.md)
 - [0013 - ライセンス GPL-2.0-or-later を導入する](https://github.com/JDimproved/rfcs/blob/master/docs/0013-introduce-license-gpl-2.0-or-later.md)
+- [0014 - alpha タグ導入による開発バージョン管理](https://github.com/JDimproved/rfcs/blob/master/docs/0014-jdim-versioning-with-alpha-tag.md)
+
 
 [README]: https://github.com/JDimproved/rfcs/blob/master/README.md
